@@ -1,0 +1,7 @@
+{
+  "name": "Sport & Bewegen Visitekaart",
+  "description": "Een professionele portfolio-website voor studenten Sport en Bewegen, gericht op professionele identiteit, ontwikkeling en ethiek.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
